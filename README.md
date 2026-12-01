@@ -31,7 +31,7 @@ Me llamo Albert, nací en 2007 y estoy estudiando un ciclo formativo de grado me
 
 ## Proyecto destacado
 
-### [CURS-SMX-25-26](https://github.com/AlbertTeruel/CURS-SMX-25-26)
+### [CURS-SMX-25-26](https://github.com/A-teruel-O/CURS-SMX-25-26)
 
 Repositorio principal del curso de Sistemas Microinformáticos y Redes 2025-26. Incluye 8 proyectos trabajados a lo largo del curso: desde la gestión de proyectos con Kanban y el control de versiones con git, hasta el despliegue de servidores Linux y Windows, servicios de red (DNS, DHCP, NFS), seguridad (PKI, DRP, LOPD), diseño UX/UI con Figma y consultoría IT para empresas reales.
 
